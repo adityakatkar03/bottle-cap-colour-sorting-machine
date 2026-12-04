@@ -1,2 +1,2 @@
 # bottle-cap-colour-sorting-machine
-Arduino-based bottle cap colour identification and automated sorting prototype.
+Development of Automated bottle cap Sorting Machine Based on colour identification.
