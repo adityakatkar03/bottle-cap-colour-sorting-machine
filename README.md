@@ -21,6 +21,7 @@ The system uses colour-based detection and programmed control logic to identify 
 - Develop custom programming for colour identification and sorting.
 - Assemble and test the complete system.
 - Troubleshoot and improve system operation.
+![working block diagram](block4.jpeg)
 
 ## 3. System Development
 
@@ -52,13 +53,13 @@ The project involved the following stages:
 ## 6. Project Documentation
 
 ### Mechanical Design
-Add CAD models, modified design views and mechanical arrangement images here.
+![CAD model](ASM4.jpeg) 
 
 ### Electronics & Sensor Integration
-Add circuit diagrams, sensor photographs and wiring images here.
+![circuit diagrams](crt3.jpeg)
 
 ### Prototype Assembly
-Add photographs of the assembled sorting machine here.
+![prototype assembled sorting machine](real2.jpeg)
 
 ## 7. Project Outcome
 
